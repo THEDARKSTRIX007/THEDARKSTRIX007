@@ -1,6 +1,6 @@
 ## Hi, I'm Priyanshu Singh
 
-Backend engineer working mostly in **Java and Spring Boot**, with GenAI features (LangChain, RAG) on top. 3 years building production systems: microservices for a building management platform used in 20+ countries, government agriculture platforms with 100,000+ users, and RAG chatbots.
+Full stack engineer working mostly in **Java, Spring Boot and React**, with GenAI features (LangChain, RAG) on top. 3 years building production systems: microservices for a building management platform used in 20+ countries, government agriculture platforms with 100,000+ users, and RAG chatbots.
 
 - **Backend:** Java 17, Spring Boot, Spring Security, JPA/Hibernate, REST, microservices
 - **GenAI:** LangChain, RAG, AWS Bedrock, OpenAI / Anthropic APIs, LoRA/QLoRA fine-tuning
